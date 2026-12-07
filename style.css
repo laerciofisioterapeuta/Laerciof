@@ -264,9 +264,9 @@ main {
         url("imagens/atuacao.jpeg");
 
     background-size: cover, cover;
-    background-position: center, center calc(50% + 40px);
+    background-position: center, center calc(40% + 40px);
     background-repeat: no-repeat;
-}
+} 
 
 .atuacao-titulo {
     text-align: center;
@@ -622,7 +622,7 @@ button:hover,
 
     .atuacao {
         padding: 70px 7%;
-        background-position: center calc(50% + 40px);
+        background-position: center calc(40% + 40px);
     }
 
     .atuacao-titulo h2 {
